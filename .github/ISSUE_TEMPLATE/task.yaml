@@ -1,0 +1,60 @@
+name: "🔧 Task"
+description: "Track technical or operational tasks that support features or maintenance"
+title: "[Task]"
+labels: ["task"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Task Summary"
+      description: "Describe what needs to be done."
+      placeholder: "Set up S3 file scanning service for uploaded documents."
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: "Deliverables / Definition of Done"
+      description: "What specific outcome or artifact should exist after this task?"
+      placeholder: |
+        - Lambda function deployed to staging
+        - Config stored in secrets manager
+        - Logs and errors visible in CloudWatch
+    validations:
+      required: true
+
+  - type: input
+    id: related_feature
+    attributes:
+      label: "Linked Feature, User Story or Epic"
+      placeholder: "DOC-01: Upload & Store Compliance Docs"
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Priority"
+      options:
+        - P0 (Critical)
+        - P1 (High)
+        - P2 (Medium)
+        - P3 (Low)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: "Size (Effort)"
+      options:
+        - XS (≤2h)
+        - S (≤1d)
+        - M (1–3d)
+        - L (3–5d)
+  
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: "Dependencies / Blockers"
+      placeholder: "Requires AWS IAM policy update before deploying scanner."
+

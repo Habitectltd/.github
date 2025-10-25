@@ -1,0 +1,41 @@
+name: "🧭 Epic (Lean)"
+description: "High-level problem/outcome grouping a few stories."
+title: "[Epic]"
+labels: ["epic"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: "What must be true when this epic is done?"
+      placeholder: "Have a working flow to upload, store, and view compliance docs."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (bullet list)
+      placeholder: |
+        - Upload PDF/JPG
+        - View document status (valid/expired)
+        - Basic reminder email
+
+  - type: textarea
+    id: stories
+    attributes:
+      label: Stories
+      description: "Link story issues (e.g., #12, #13)."
+      placeholder: |
+        - #12 Upload EPC
+        - #13 View expiry
+
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of Done
+      options:
+        - label: works end-to-end
+        - label: No P0 bugs open
+        - label: Basic README notes updated
+

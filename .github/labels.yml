@@ -1,0 +1,11 @@
+- name: type:epic
+  color: dc819b
+  description: Large feature containing multiple stories
+
+- name: type:story
+  color: 6e29a6
+  description: User story representing one user goal
+
+- name: type:task
+  color: 47b3bb
+  description: Single unit of work derived from a story

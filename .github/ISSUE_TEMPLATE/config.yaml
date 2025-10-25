@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+
+# discussions and wiki not currently enabled
+# contact_links:
+  # - name: 💡 Feature Discussion
+  #   url: https://github.com/<your-org>/<repo>/discussions
+  #   about: "Propose or refine ideas before raising a new Feature issue."
+  # - name: 🧭 Docs / Setup Guide
+  #   url: https://github.com/<your-org>/<repo>/wiki
+  #   about: "Read documentation and developer onboarding notes."
+

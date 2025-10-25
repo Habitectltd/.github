@@ -1,0 +1,68 @@
+name: "🧩 Feature"
+description: "Request or define a new feature for the Property Compliance Platform"
+title: "[Feature]"
+labels: ["feature"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Feature Summary"
+      description: "Briefly describe what this feature does and why it matters."
+      placeholder: "Allow landlords to upload EPC and Gas Safety certificates for each property."
+    validations:
+      required: true
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: "Goals / Value"
+      description: "Why this feature exists — who benefits and what business value it provides."
+      placeholder: "Improves compliance visibility for landlords and reduces missed expiry risks."
+  
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Acceptance Criteria"
+      description: "List the functional conditions that must be met for completion."
+      placeholder: |
+        - User can upload a valid document type (PDF/JPEG)
+        - Validation on expiry date and type
+        - Confirmation message shown on success
+        - File stored securely in S3 with metadata
+    validations:
+      required: true
+
+  - type: input
+    id: epic
+    attributes:
+      label: "Epic Link"
+      description: "Which Epic does this feature belong to?"
+      placeholder: "Compliance Docs"
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Priority"
+      options:
+        - P0 (Critical)
+        - P1 (High)
+        - P2 (Medium)
+        - P3 (Low)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: "Size (Effort)"
+      options:
+        - S (≤1 day)
+        - M (1–3 days)
+        - L (3–5 days)
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Additional Notes / Design References"
+      placeholder: "Include any mockups, Figma links, or API references."
+

@@ -1,0 +1,59 @@
+name: "🐞 Bug Report"
+description: "Report an issue or unexpected behavior in the Property Compliance Platform"
+title: "[Bug] <short description>"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Bug Description"
+      description: "What went wrong?"
+      placeholder: "Uploading a PDF larger than 10MB causes a blank error screen."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      description: "List the steps to reproduce this bug."
+      placeholder: |
+        1. Go to Documents tab
+        2. Click Upload EPC
+        3. Choose a 15MB PDF
+        4. Observe the blank page
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior"
+      placeholder: "Show a proper error message that file exceeds upload limit (10MB)."
+  
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual Behavior"
+      placeholder: "App shows blank page, no error visible."
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment"
+      placeholder: "Staging / Chrome 129 / macOS"
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Screenshots / Logs"
+      description: "Attach any screenshots, error logs, or network traces."
+  
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Severity"
+      options:
+        - Critical (Blocks major workflows)
+        - High (Affects core functionality)
+        - Medium (Minor functional bug)
+        - Low (Cosmetic or edge case)"
+

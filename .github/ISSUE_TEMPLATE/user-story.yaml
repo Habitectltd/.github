@@ -1,0 +1,35 @@
+name: "👤 User Story (Lean)"
+description: "Small piece of user value linked to an Epic."
+title: "[Story] As a <role>, I can <action> so that <value>"
+labels: ["user story"]
+body:
+
+  - type: input
+    id: epic
+    attributes:
+      label: Epic
+      placeholder: "#<epic issue id> or epic name"
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (3–5 bullets)
+      placeholder: |
+        - Accepts PDF or JPG
+        - Shows success/failure
+        - File stored and listed on property page
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: ["P0","P1","P2"]
+
+  - type: checkboxes
+    id: done
+    attributes:
+      label: DoD (PoC)
+      options:
+        - label: Acceptance criteria met
